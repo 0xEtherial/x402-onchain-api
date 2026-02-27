@@ -136,3 +136,9 @@ node server.js
 ```
 
 No API keys needed. All data sources are free public APIs.
+
+## Architecture
+
+- **Server:** Express.js
+- **Payment:** x402 protocol integration
+- **Deployment:** Documented in DEPLOY.md
